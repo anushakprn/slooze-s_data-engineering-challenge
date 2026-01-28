@@ -1,0 +1,6 @@
+﻿product_name,company,location,price,platform,category,scraped_at,price_numeric,location_raw,city,state
+N95 Mask,HealthCorp,New Delhi,1000,indiamart,protective,2025-12-01T10:00:00,1000.0,New Delhi,New Delhi,
+Surgical Mask,MedSupplies,Mumbai,200,alibaba,protective,2025-12-02T11:30:00,200.0,Mumbai,Mumbai,
+Face Shield,ShieldWorks,Delhi,1500,indiamart,protective,2025-12-03T09:15:00,1500.0,Delhi,Delhi,
+Latex Gloves,GloveCo,Kolkata,500,alibaba,accessories,2025-12-04T14:45:00,500.0,Kolkata,Kolkata,
+Industrial Mask,IndusGear,Bengaluru,2500,indiamart,industrial,2025-12-05T08:20:00,2500.0,Bengaluru,Bengaluru,

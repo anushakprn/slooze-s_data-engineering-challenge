@@ -1,0 +1,180 @@
+2026-01-29 00:08:54,690 - __main__ - INFO - Starting indiamart scraper...
+2026-01-29 00:08:54,690 - __main__ - INFO - Scraping category: face-mask
+2026-01-29 00:08:54,695 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 00:08:56,480 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:08:57,035 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:08:57,465 - WDM - INFO - There is no [win64] chromedriver "144.0.7559.109" for browser google-chrome "144.0.7559" in cache
+2026-01-29 00:08:57,465 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:08:58,505 - WDM - INFO - WebDriver version 144.0.7559.109 selected
+2026-01-29 00:08:58,512 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/144.0.7559.109/win32/chromedriver-win32.zip
+2026-01-29 00:08:58,513 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/144.0.7559.109/win32/chromedriver-win32.zip
+2026-01-29 00:08:58,994 - WDM - INFO - Driver downloading response is 200
+2026-01-29 00:09:01,655 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:09:02,215 - WDM - INFO - Driver has been saved in cache [C:\Users\anush\.wdm\drivers\chromedriver\win64\144.0.7559.109]
+2026-01-29 00:09:05,791 - scraper.base_scraper - INFO - Scraping face-mask from indiamart
+2026-01-29 00:09:05,791 - scraper.base_scraper - INFO - Processing page 1: https://www.indiamart.com/impcat/face-mask.html
+2026-01-29 00:09:41,232 - scraper.base_scraper - WARNING - Timeout on page 1
+2026-01-29 00:09:41,232 - scraper.base_scraper - WARNING - No data to save for category face-mask
+2026-01-29 00:09:41,235 - __main__ - WARNING - No data scraped from face-mask
+2026-01-29 00:09:41,236 - __main__ - INFO - Scraping category: industrial-robots
+2026-01-29 00:09:41,236 - scraper.base_scraper - INFO - Scraping industrial-robots from indiamart
+2026-01-29 00:09:41,236 - scraper.base_scraper - INFO - Processing page 1: https://www.indiamart.com/impcat/industrial-robots.html
+2026-01-29 00:10:17,495 - scraper.base_scraper - WARNING - Timeout on page 1
+2026-01-29 00:10:17,495 - scraper.base_scraper - WARNING - No data to save for category industrial-robots
+2026-01-29 00:10:17,495 - __main__ - WARNING - No data scraped from industrial-robots
+2026-01-29 00:10:17,502 - __main__ - INFO - Scraping category: textile-machinery
+2026-01-29 00:10:17,502 - scraper.base_scraper - INFO - Scraping textile-machinery from indiamart
+2026-01-29 00:10:17,502 - scraper.base_scraper - INFO - Processing page 1: https://www.indiamart.com/impcat/textile-machinery.html
+2026-01-29 00:10:52,655 - scraper.base_scraper - WARNING - Timeout on page 1
+2026-01-29 00:10:52,655 - scraper.base_scraper - WARNING - No data to save for category textile-machinery
+2026-01-29 00:10:52,655 - __main__ - WARNING - No data scraped from textile-machinery
+2026-01-29 00:10:54,939 - scraper.base_scraper - INFO - Browser closed
+2026-01-29 00:10:54,939 - __main__ - ERROR - No data was scraped!
+2026-01-29 00:10:59,023 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50134): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/c9ede30b694ade18e0d579955c3047e7
+2026-01-29 00:11:03,130 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50134): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/c9ede30b694ade18e0d579955c3047e7
+2026-01-29 00:11:07,215 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50134): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/c9ede30b694ade18e0d579955c3047e7
+2026-01-29 00:11:11,308 - scraper.base_scraper - INFO - Browser closed
+2026-01-29 00:12:13,013 - __main__ - INFO - Starting indiamart scraper...
+2026-01-29 00:12:13,013 - __main__ - INFO - Scraping category: face-mask
+2026-01-29 00:12:13,017 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 00:12:14,465 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:12:14,885 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:12:15,271 - WDM - INFO - Driver [C:\Users\anush\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 00:12:16,486 - scraper.base_scraper - INFO - Scraping face-mask from indiamart
+2026-01-29 00:12:16,486 - scraper.base_scraper - INFO - Processing page 1: https://www.indiamart.com/impcat/face-mask.html
+2026-01-29 00:13:21,707 - scraper.base_scraper - WARNING - Timeout on page 1
+2026-01-29 00:13:21,707 - scraper.base_scraper - WARNING - No data to save for category face-mask
+2026-01-29 00:13:21,707 - __main__ - WARNING - No data scraped from face-mask
+2026-01-29 00:13:21,707 - __main__ - INFO - Scraping category: industrial-robots
+2026-01-29 00:13:21,707 - scraper.base_scraper - INFO - Scraping industrial-robots from indiamart
+2026-01-29 00:13:21,707 - scraper.base_scraper - INFO - Processing page 1: https://www.indiamart.com/impcat/industrial-robots.html
+2026-01-29 00:14:26,558 - scraper.base_scraper - WARNING - Timeout on page 1
+2026-01-29 00:14:26,558 - scraper.base_scraper - WARNING - No data to save for category industrial-robots
+2026-01-29 00:14:26,558 - __main__ - WARNING - No data scraped from industrial-robots
+2026-01-29 00:14:26,565 - __main__ - INFO - Scraping category: textile-machinery
+2026-01-29 00:14:26,565 - scraper.base_scraper - INFO - Scraping textile-machinery from indiamart
+2026-01-29 00:14:26,566 - scraper.base_scraper - INFO - Processing page 1: https://www.indiamart.com/impcat/textile-machinery.html
+2026-01-29 00:15:31,067 - scraper.base_scraper - WARNING - Timeout on page 1
+2026-01-29 00:15:31,067 - scraper.base_scraper - WARNING - No data to save for category textile-machinery
+2026-01-29 00:15:31,067 - __main__ - WARNING - No data scraped from textile-machinery
+2026-01-29 00:15:33,376 - scraper.base_scraper - INFO - Browser closed
+2026-01-29 00:15:33,376 - __main__ - ERROR - No data was scraped!
+2026-01-29 00:15:37,445 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51572): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/022877af7791d7d43146abcc98d3b42b
+2026-01-29 00:15:41,524 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51572): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/022877af7791d7d43146abcc98d3b42b
+2026-01-29 00:15:45,588 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51572): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/022877af7791d7d43146abcc98d3b42b
+2026-01-29 00:15:49,703 - scraper.base_scraper - INFO - Browser closed
+2026-01-29 00:16:07,049 - __main__ - INFO - Starting indiamart scraper...
+2026-01-29 00:16:07,049 - __main__ - INFO - Scraping category: face-mask
+2026-01-29 00:16:07,057 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 00:16:08,553 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:16:09,120 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:16:09,736 - WDM - INFO - Driver [C:\Users\anush\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 00:16:11,013 - scraper.base_scraper - INFO - Scraping face-mask from indiamart
+2026-01-29 00:16:11,015 - scraper.base_scraper - INFO - Processing page 1: https://www.indiamart.com/impcat/face-mask.html
+2026-01-29 00:34:20,696 - __main__ - INFO - Starting alibaba scraper...
+2026-01-29 00:34:20,696 - __main__ - INFO - Scraping category: face-mask
+2026-01-29 00:34:20,704 - WDM - INFO - ====== WebDriver manager ======
+2026-01-29 00:34:22,233 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:34:22,673 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-29 00:34:23,092 - WDM - INFO - Driver [C:\Users\anush\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-29 00:34:25,451 - scraper.base_scraper - INFO - Scraping face-mask from alibaba
+2026-01-29 00:34:25,453 - scraper.base_scraper - INFO - Processing page 1: https://www.alibaba.com/trade/search?fsb=y&IndexArea=product_en&CatId=&SearchText=face-mask
+2026-01-29 00:34:44,288 - scraper.base_scraper - ERROR - Error on page 1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.97)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x398543
+	0x398584
+	0x18b4e0
+	0x169f53
+	0x1fee6b
+	0x214e59
+	0x1f7fb6
+	0x1c96f9
+	0x1ca4b4
+	0x5ed034
+	0x5e82c9
+	0x606460
+	0x3b1a68
+	0x3b988d
+	0x3a0df8
+	0x3a0fc2
+	0x38ab3a
+	0x759b5d49
+	0x76fbd5db
+	0x76fbd561
+	(nil)
+
+2026-01-29 00:34:44,288 - scraper.base_scraper - WARNING - No data to save for category face-mask
+2026-01-29 00:34:44,290 - __main__ - WARNING - No data scraped from face-mask
+2026-01-29 00:34:44,290 - __main__ - INFO - Scraping category: industrial-robots
+2026-01-29 00:34:44,290 - scraper.base_scraper - INFO - Scraping industrial-robots from alibaba
+2026-01-29 00:34:44,292 - scraper.base_scraper - INFO - Processing page 1: https://www.alibaba.com/trade/search?fsb=y&IndexArea=product_en&CatId=&SearchText=industrial-robots
+2026-01-29 00:34:44,294 - scraper.base_scraper - ERROR - Error on page 1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.97)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x398543
+	0x398584
+	0x18b4e0
+	0x169f53
+	0x1fee6b
+	0x214e59
+	0x1f7fb6
+	0x1c96f9
+	0x1ca4b4
+	0x5ed034
+	0x5e82c9
+	0x606460
+	0x3b1a68
+	0x3b988d
+	0x3a0df8
+	0x3a0fc2
+	0x38ab3a
+	0x759b5d49
+	0x76fbd5db
+	0x76fbd561
+	(nil)
+
+2026-01-29 00:34:44,294 - scraper.base_scraper - WARNING - No data to save for category industrial-robots
+2026-01-29 00:34:44,294 - __main__ - WARNING - No data scraped from industrial-robots
+2026-01-29 00:34:44,294 - __main__ - INFO - Scraping category: textile-machinery
+2026-01-29 00:34:44,299 - scraper.base_scraper - INFO - Scraping textile-machinery from alibaba
+2026-01-29 00:34:44,299 - scraper.base_scraper - INFO - Processing page 1: https://www.alibaba.com/trade/search?fsb=y&IndexArea=product_en&CatId=&SearchText=textile-machinery
+2026-01-29 00:34:44,302 - scraper.base_scraper - ERROR - Error on page 1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.97)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x398543
+	0x398584
+	0x18b4e0
+	0x169f53
+	0x1fee6b
+	0x214e59
+	0x1f7fb6
+	0x1c96f9
+	0x1ca4b4
+	0x5ed034
+	0x5e82c9
+	0x606460
+	0x3b1a68
+	0x3b988d
+	0x3a0df8
+	0x3a0fc2
+	0x38ab3a
+	0x759b5d49
+	0x76fbd5db
+	0x76fbd561
+	(nil)
+
+2026-01-29 00:34:44,302 - scraper.base_scraper - WARNING - No data to save for category textile-machinery
+2026-01-29 00:34:44,302 - __main__ - WARNING - No data scraped from textile-machinery
+2026-01-29 00:34:46,442 - scraper.base_scraper - INFO - Browser closed
+2026-01-29 00:34:46,442 - __main__ - ERROR - No data was scraped!
+2026-01-29 00:34:50,522 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60588): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/4e162b149513a50c28dc85d79ec21431
+2026-01-29 00:34:54,602 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60588): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/4e162b149513a50c28dc85d79ec21431
+2026-01-29 00:34:58,670 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60588): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/4e162b149513a50c28dc85d79ec21431
+2026-01-29 00:35:02,715 - scraper.base_scraper - INFO - Browser closed

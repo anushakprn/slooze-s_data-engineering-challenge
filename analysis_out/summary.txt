@@ -1,0 +1,36 @@
+EDA Summary Report
+==================
+
+Summary Statistics:
+- Total products: 5
+- Unique companies: 5
+- Unique locations: 5
+- Platforms: indiamart, alibaba
+- Categories: protective, accessories, industrial
+- Date range: 2025-12-01 10:00:00 to 2025-12-05 08:20:00
+
+Top Categories:
+- protective: 3 (60.0%)
+- accessories: 1 (20.0%)
+- industrial: 1 (20.0%)
+
+Top Locations (sample): New Delhi, Mumbai, Delhi, Kolkata, Bengaluru
+
+Top Companies (sample): HealthCorp, MedSupplies, ShieldWorks, GloveCo, IndusGear
+
+Price analysis: none (no numeric prices extracted)
+
+Top keywords: surgical, shield, latex, gloves
+
+Generated visualization files (in this folder):
+- category_category_distribution.html
+- category_category_distribution.png
+- location_location_heatmap.html
+- platform_platform_comparison.html
+- wordcloud_wordcloud.png
+
+Report JSON: eda_report.json
+
+Notes:
+- To view interactive HTML visualizations, open the `.html` files in a browser.
+- PNG files are available for quick previews.

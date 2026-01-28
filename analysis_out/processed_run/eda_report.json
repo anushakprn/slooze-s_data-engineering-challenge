@@ -1,0 +1,122 @@
+EXPLORATORY DATA ANALYSIS REPORT
+================================================================================
+{
+  "summary": {
+    "total_products": 5,
+    "total_companies": 5,
+    "total_locations": 5,
+    "platforms": [
+      "indiamart",
+      "alibaba"
+    ],
+    "categories": [
+      "protective",
+      "accessories",
+      "industrial"
+    ],
+    "date_range": {
+      "start": "2025-12-01 10:00:00",
+      "end": "2025-12-05 08:20:00"
+    }
+  },
+  "categories": [
+    {
+      "category": "protective",
+      "count": 3,
+      "percentage": 60.0
+    },
+    {
+      "category": "accessories",
+      "count": 1,
+      "percentage": 20.0
+    },
+    {
+      "category": "industrial",
+      "count": 1,
+      "percentage": 20.0
+    }
+  ],
+  "locations": [
+    {
+      "location": "New Delhi",
+      "count": 1,
+      "city": "New Delhi",
+      "state": NaN
+    },
+    {
+      "location": "Mumbai",
+      "count": 1,
+      "city": "Mumbai",
+      "state": NaN
+    },
+    {
+      "location": "Delhi",
+      "count": 1,
+      "city": "Delhi",
+      "state": NaN
+    },
+    {
+      "location": "Kolkata",
+      "count": 1,
+      "city": "Kolkata",
+      "state": NaN
+    },
+    {
+      "location": "Bengaluru",
+      "count": 1,
+      "city": "Bengaluru",
+      "state": NaN
+    }
+  ],
+  "companies": [
+    {
+      "company": "HealthCorp",
+      "product_count": 1,
+      "location": "New Delhi"
+    },
+    {
+      "company": "MedSupplies",
+      "product_count": 1,
+      "location": "Mumbai"
+    },
+    {
+      "company": "ShieldWorks",
+      "product_count": 1,
+      "location": "Delhi"
+    },
+    {
+      "company": "GloveCo",
+      "product_count": 1,
+      "location": "Kolkata"
+    },
+    {
+      "company": "IndusGear",
+      "product_count": 1,
+      "location": "Bengaluru"
+    }
+  ],
+  "prices": {
+    "count": 5,
+    "mean": 1140.0,
+    "median": 1000.0,
+    "std": 907.1934744033381,
+    "min": 200.0,
+    "max": 2500.0,
+    "q25": 500.0,
+    "q75": 1500.0,
+    "range_distribution": {
+      "1K-5K": 3,
+      "100-500": 1,
+      "500-1K": 1,
+      "<100": 0,
+      "5K-10K": 0,
+      ">10K": 0
+    }
+  },
+  "keywords": {
+    "surgical": 1,
+    "shield": 1,
+    "latex": 1,
+    "gloves": 1
+  }
+}

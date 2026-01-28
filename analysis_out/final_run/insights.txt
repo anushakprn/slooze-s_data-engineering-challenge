@@ -1,0 +1,29 @@
+Summary Insights (from data/processed/sample.csv):
+
+1) Category distribution:
+- Protective products dominate (3 of 5, 60%). Other categories: accessories, industrial.
+
+2) Price patterns:
+- Prices vary widely (200 to 2500 INR). Protective products include both low- and high-priced items.
+
+3) Supplier geography:
+- Suppliers are distributed across multiple metro areas (New Delhi, Delhi, Mumbai, Kolkata, Bengaluru).
+- Note: location naming inconsistency ("New Delhi" vs "Delhi") — normalize during ETL.
+
+4) Data quality issues:
+- No missing prices in this sample; real crawled data may contain missing or nonstandard price formats.
+- No duplicate (product_name, company) pairs found in sample.
+- Location inconsistencies and price formatting expected in larger crawls.
+
+Recommendations:
+- Normalize `location` (split city/state), parse `price` to numeric, and standardize currency.
+- Expand crawl depth (more pages/categories) and include supplier unique IDs or URLs to avoid duplicates.
+- Implement location canonicalization (geocoding or mapping table) for regional analysis.
+
+Files produced:
+- EDA report JSON: analysis_out/final_run/eda_report.json
+- Visualizations (HTML/PNG): analysis_out/final_run/
+
+If you want, I can:
+- Run a non-headless Selenium crawl for Alibaba (safer to capture rendered content).
+- Implement location normalization + price parsing and re-run EDA on larger crawled data.
